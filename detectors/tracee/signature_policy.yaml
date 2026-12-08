@@ -1,0 +1,11 @@
+apiVersion: tracee.aquasec.com/v1beta1
+kind: Policy
+metadata:
+  name: signature-alert
+  annotations:
+    description: "Detection of hidden executable files"
+spec:
+  scope:
+    - pidns=4026532255
+  rules:
+    - event: hidden_file_created

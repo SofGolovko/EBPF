@@ -1,0 +1,54 @@
+2: prog_array  name hid_jmp_table  flags 0x0
+	key 4B  value 4B  max_entries 1024  memlock 8576B
+	owner_prog_type tracing  owner jited
+44: prog_array  name custom_sys_exit  flags 0x0
+	key 4B  value 4B  max_entries 3  memlock 408B
+	owner_prog_type tracing  owner jited
+45: prog_array  name syscall_exit_ta  flags 0x0
+	key 4B  value 4B  max_entries 512  memlock 4480B
+	owner_prog_type tracing  owner jited
+	btf_id 105
+46: prog_array  name syscall_exit_ex  flags 0x0
+	key 4B  value 4B  max_entries 15  memlock 504B
+	owner_prog_type tracing  owner jited
+	btf_id 105
+47: array  name interesting_sys  flags 0x0
+	key 4B  value 1B  max_entries 512  memlock 4480B
+	btf_id 105
+48: array  name capture_setting  flags 0x0
+	key 4B  value 32B  max_entries 1  memlock 416B
+	btf_id 105
+49: array  name iter_auxiliary_  flags 0x0
+	key 4B  value 131096B  max_entries 1  memlock 131480B
+	btf_id 105
+50: array  name iter_counters_m  flags 0x0
+	key 4B  value 168B  max_entries 1  memlock 552B
+	btf_id 105
+51: array  name auxiliary_maps  flags 0x0
+	key 4B  value 131096B  max_entries 16  memlock 2097920B
+	btf_id 105
+52: array  name counter_maps  flags 0x0
+	key 4B  value 136B  max_entries 8  memlock 1472B
+	btf_id 105
+53: array_of_maps  name ringbuf_maps  flags 0x0
+	key 4B  value 4B  max_entries 8  memlock 448B
+54: prog_array  name extra_sched_pro  flags 0x0
+	key 4B  value 4B  max_entries 2  memlock 400B
+	owner_prog_type tracing  owner jited
+55: array  name bpf_prob.rodata  flags 0x480
+	key 4B  value 711197B  max_entries 1  memlock 716800B
+	btf_id 105  frozen
+56: array  name bpf_prob.bss  flags 0x400
+	key 4B  value 2793B  max_entries 1  memlock 8192B
+	btf_id 105
+57: array  name bpf_prob.data  flags 0x400
+	key 4B  value 2793B  max_entries 1  memlock 8192B
+	btf_id 105
+58: ringbuf  flags 0x0
+	key 0B  value 0B  max_entries 8388608  memlock 8434072B
+59: ringbuf  flags 0x0
+	key 0B  value 0B  max_entries 8388608  memlock 8434072B
+60: ringbuf  flags 0x0
+	key 0B  value 0B  max_entries 8388608  memlock 8434072B
+61: ringbuf  flags 0x0
+	key 0B  value 0B  max_entries 8388608  memlock 8434072B

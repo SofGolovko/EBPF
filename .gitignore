@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+kubeconfig.*
+.DS_Store
+.idea/
+.vscode/
+
+# Duplicate experiment snapshots
+experiments/results/baseline-raw-20261208.prom
+experiments/results/baseline-resource-20261208.csv
+detectors/falco/lab_rules.yaml.bak

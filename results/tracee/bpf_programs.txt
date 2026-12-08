@@ -1,0 +1,181 @@
+2: tracing  name hid_tail_call  tag 7cc47bbf07148bfe  gpl
+	loaded_at 2026-12-07T13:14:47+0300  uid 0
+	xlated 56B  jited 138B  memlock 4096B  map_ids 2
+	btf_id 6
+424: cgroup_device  name sd_devices  tag e3dbd137be8d6168  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 504B  jited 314B  memlock 4096B
+425: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+426: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+427: cgroup_device  name sd_devices  tag c8b47a902f1cc68b  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 464B  jited 293B  memlock 4096B
+428: cgroup_device  name sd_devices  tag 8b9c33f36f812014  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 744B  jited 452B  memlock 4096B
+429: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+430: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+431: cgroup_device  name sd_devices  tag e3dbd137be8d6168  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 504B  jited 314B  memlock 4096B
+432: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+433: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+434: cgroup_device  name sd_devices  tag ee0e253c78993a24  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 416B  jited 263B  memlock 4096B
+435: cgroup_device  name sd_devices  tag fbee7646fdd03110  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 184B  jited 106B  memlock 4096B
+879: cgroup_device  name sd_devices  tag 81dfab3bd7eb416a  gpl
+	loaded_at 2026-12-07T13:29:41+0300  uid 0
+	xlated 472B  jited 299B  memlock 4096B
+881: cgroup_device  tag ab4bc4523b7fe6b4
+	loaded_at 2026-12-07T13:29:41+0300  uid 0
+	xlated 552B  jited 361B  memlock 4096B
+1699: cgroup_device  tag 3918c82a5f4c0360
+	loaded_at 2026-12-07T14:04:39+0300  uid 0
+	xlated 64B  jited 45B  memlock 4096B
+1707: raw_tracepoint  name sys_enter_init  tag db9023176bc57d8a  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 4488B  jited 2877B  memlock 8192B  map_ids 1241,1283,1242,1239,1243,1244,1340,1341
+	btf_id 508
+1709: raw_tracepoint  name sys_enter_submit  tag 66981998a797cac6  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 30072B  jited 19488B  memlock 32768B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1272,1341,1245,1276,1327,1244,1340
+	btf_id 508
+1710: raw_tracepoint  name sys_exit_init  tag 2fef2d5710c36149  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 3736B  jited 2373B  memlock 4096B  map_ids 1241,1283,1242,1239,1247,1248,1340,1341
+	btf_id 508
+1711: raw_tracepoint  name sys_exit_submit  tag df19f6c63db41293  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 19656B  jited 12565B  memlock 20480B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1340,1276,1327,1248,1341
+	btf_id 508
+1712: raw_tracepoint  name syscall__execve_enter  tag a8c4e04986a3966b  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 31928B  jited 19266B  memlock 32768B  map_ids 1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1713: raw_tracepoint  name syscall__execve_exit  tag ecf504052b80c77b  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 31944B  jited 19237B  memlock 32768B  map_ids 1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1714: raw_tracepoint  name syscall__execveat_enter  tag dda6a713d5ed53ce  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 32336B  jited 19525B  memlock 32768B  map_ids 1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1715: raw_tracepoint  name syscall__execveat_exit  tag b0448a96482f2257  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 32344B  jited 19493B  memlock 32768B  map_ids 1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1716: kprobe  name sys_dup_exit_tail  tag 9cfda6dfd6daeeae  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 18616B  jited 11391B  memlock 20480B  map_ids 1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1717: raw_tracepoint  name tracepoint__sched__sched_process_fork  tag d4b6115bafc26d04  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 31544B  jited 18068B  memlock 32768B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1282,1326,1295,1292,1298,1342,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1718: kprobe  name lkm_seeker_modtree_loop  tag a7f3888dff4c8734  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 107864B  jited 67124B  memlock 114688B  map_ids 1280,1242,1241,1251,1255,1256,1336,1261,1342,1276,1327,1283,1282,1326,1257,1340,1341
+	btf_id 508
+1719: kprobe  name lkm_seeker_kset_tail  tag 9a2290816be9f0e9  gpl
+	loaded_at 2026-12-07T14:04:40+0300  uid 0
+	xlated 111624B  jited 70335B  memlock 122880B  map_ids 1283,1280,1242,1241,1251,1266,1336,1261,1342,1276,1327,1257,1282,1326,1340,1341
+	btf_id 508
+1720: kprobe  name lkm_seeker_mod_tree_tail  tag a5bc07124f12d9be  gpl
+	loaded_at 2026-12-07T14:04:41+0300  uid 0
+	xlated 984B  jited 677B  memlock 4096B  map_ids 1283,1280,1242,1241,1251,1266,1255,1257,1282,1326,1340,1341
+	btf_id 508
+1721: kprobe  name lkm_seeker_proc_tail  tag 8ea1b2bbe4faab31  gpl
+	loaded_at 2026-12-07T14:04:41+0300  uid 0
+	xlated 101976B  jited 65274B  memlock 110592B  map_ids 1283,1280,1242,1241,1251,1266,1336,1342,1276,1327,1257,1282,1326,1340,1341
+	btf_id 508
+1722: kprobe  name lkm_seeker_new_mod_only_tail  tag 104516fe85abcc1a  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 6312B  jited 3545B  memlock 8192B  map_ids 1283,1280,1242,1241,1251,1266,1260,1282,1326,1276,1327,1340,1341
+	btf_id 508
+1723: raw_tracepoint  name tracepoint__sched__sched_process_exec  tag 2723291ad9469ef1  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 35040B  jited 22727B  memlock 36864B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1272,1341,1295,1292,1298,1301,1304,1316,1319,1254,1322,1259,1340
+	btf_id 508
+1724: raw_tracepoint  name sched_process_exec_event_submit_tail  tag c58f5833bd7c486f  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 38224B  jited 22587B  memlock 40960B  map_ids 1280,1242,1241,1251,1272,1341,1276,1327,1340
+	btf_id 508
+1725: raw_tracepoint  name tracepoint__sched__sched_process_exit  tag b0f694832cb5fe4c  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 14312B  jited 7929B  memlock 16384B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1726: raw_tracepoint  name tracepoint__sched__sched_process_free  tag ef4ff03030704f09  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 440B  jited 252B  memlock 4096B  map_ids 1251,1242,1254,1340,1341
+	btf_id 508
+1727: raw_tracepoint  name syscall__accept4  tag 565e26a13d716505  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 13824B  jited 8570B  memlock 16384B  map_ids 1265,1280,1242,1241,1251,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340,1341
+	btf_id 508
+1728: kprobe  name send_bin  tag d6c6948c594e9ef5  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 1440B  jited 985B  memlock 4096B  map_ids 1280,1272,1328,1257,1340,1341
+	btf_id 508
+1729: raw_tracepoint  name send_bin_tp  tag 18fab7ebc0fa5f05  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 1440B  jited 985B  memlock 4096B  map_ids 1280,1272,1328,1259,1340,1341
+	btf_id 508
+1730: kprobe  name trace_ret_vfs_write_tail  tag 9a8b471cbc03798e  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 51888B  jited 33687B  memlock 53248B  map_ids 1265,1280,1242,1239,1251,1283,1241,1258,1295,1292,1298,1301,1304,1316,1319,1254,1322,1285,1267,1272,1341,1282,1326,1269,1266,1286,1257,1340
+	btf_id 508
+1731: kprobe  name trace_ret_vfs_writev_tail  tag 0bb27e1a4bc99bd3  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 51864B  jited 33625B  memlock 53248B  map_ids 1265,1280,1242,1239,1251,1283,1241,1258,1295,1292,1298,1301,1304,1316,1319,1254,1322,1285,1267,1272,1341,1282,1326,1269,1266,1286,1257,1340
+	btf_id 508
+1732: kprobe  name trace_ret_kernel_write_tail  tag 81eeb43b8a05c66f  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 51888B  jited 33687B  memlock 53248B  map_ids 1265,1280,1242,1239,1251,1283,1241,1258,1295,1292,1298,1301,1304,1316,1319,1254,1322,1285,1267,1272,1341,1282,1326,1269,1266,1286,1257,1340
+	btf_id 508
+1733: kprobe  name trace_ret_vfs_read_tail  tag 1544f15083877ebd  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 30184B  jited 19576B  memlock 32768B  map_ids 1265,1280,1242,1239,1251,1283,1241,1258,1285,1268,1272,1341,1282,1326,1269,1266,1257,1286,1340
+	btf_id 508
+1734: kprobe  name trace_ret_vfs_readv_tail  tag 8e83b1c112076ca8  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 31152B  jited 20281B  memlock 32768B  map_ids 1265,1280,1242,1239,1251,1283,1241,1258,1285,1268,1272,1341,1282,1326,1269,1266,1286,1257,1340
+	btf_id 508
+1735: raw_tracepoint  name syscall__init_module  tag 8db91f54f48aeba4  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 936B  jited 647B  memlock 4096B  map_ids 1280,1242,1241,1251,1259,1340,1341
+	btf_id 508
+1736: kprobe  name trace_load_elf_phdrs  tag e6384672c6ffa6fb  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 30040B  jited 16926B  memlock 32768B  map_ids 1280,1242,1239,1251,1283,1241,1258,1325,1272,1341,1295,1292,1298,1301,1304,1316,1319,1254,1322,1276,1327,1340
+	btf_id 508
+1737: kprobe  name process_execute_failed_tail  tag 4793b6829177e88b  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 20056B  jited 11869B  memlock 20480B  map_ids 1280,1242,1241,1251,1272,1341,1276,1327,1340
+	btf_id 508
+1738: kprobe  name syscall_checker  tag 86b1355ade05f901  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 23456B  jited 13582B  memlock 40960B  map_ids 1264,1239,1337,1280,1242,1251,1283,1241,1258,1325,1295,1292,1298,1301,1304,1316,1319,1254,1322,1342,1282,1326,1338,1275,1341,1276,1327,1340
+	btf_id 508
+1739: raw_tracepoint  name cgroup_mkdir_signal  tag 7688dfc989b9b448  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 1536B  jited 907B  memlock 4096B  map_ids 1242,1281,1258,1329,1340,1341
+	btf_id 508
+1740: raw_tracepoint  name cgroup_rmdir_signal  tag 219526aeb013f503  gpl
+	loaded_at 2026-12-07T14:04:42+0300  uid 0
+	xlated 1496B  jited 889B  memlock 4096B  map_ids 1242,1281,1258,1329,1340,1341
+	btf_id 508

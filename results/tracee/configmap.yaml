@@ -1,0 +1,37 @@
+apiVersion: v1
+data:
+  config.yaml: |
+    buffers:
+      kernel:
+        events: 1024
+
+    server:
+      http-address: ":3366"
+      metrics: true
+      healthz: true
+      pprof: false
+      pyroscope: false
+
+    logging:
+      level: info
+
+    output:
+      - json
+      - option:parse-arguments
+      - option:exec-hash=dev-inode
+kind: ConfigMap
+metadata:
+  annotations:
+    meta.helm.sh/release-name: tracee
+    meta.helm.sh/release-namespace: tracee
+  creationTimestamp: "2026-12-07T19:23:25Z"
+  labels:
+    app.kubernetes.io/instance: tracee
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: tracee
+    app.kubernetes.io/version: 0.24.1
+    helm.sh/chart: tracee-0.24.1
+  name: tracee-config
+  namespace: tracee
+  resourceVersion: "10744"
+  uid: d64a0f90-2b70-4664-8516-e415c5161671

@@ -1,0 +1,20 @@
+===== DATE =====
+2026-12-08T16:37:44+03:00
+===== KERNEL =====
+6.8.0-155-generic
+===== MINIKUBE =====
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+===== KUBECTL =====
+Client Version: v1.37.0
+Kustomize Version: v5.8.1
+===== DAEMONSETS AND IMAGES =====
+falco/falco	docker.io/falcosecurity/falco:0.45.2
+kube-system/tetragon	quay.io/cilium/hubble-export-stdout:v1.1.1 quay.io/cilium/tetragon:v1.8.0
+tracee/tracee	docker.io/aquasec/tracee:0.24.1
+===== TEST PODS =====
+NAME                   READY   STATUS    RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+tracee-shell-test-02   1/1     Running   0          20m   10.244.0.25   ebpf-security   <none>           <none>
+===== RESOURCE METRICS =====
+error: Metrics API not available
+error: Metrics API not available

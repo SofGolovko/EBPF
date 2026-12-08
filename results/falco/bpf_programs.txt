@@ -1,0 +1,836 @@
+2: tracing  name hid_tail_call  tag 7cc47bbf07148bfe  gpl
+	loaded_at 2026-12-07T13:14:47+0300  uid 0
+	xlated 56B  jited 138B  memlock 4096B  map_ids 2
+	btf_id 6
+224: tracing  name t_hotplug  tag 16a700ac32d98b16  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1168B  jited 618B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+225: tracing  name t_drop_e  tag 57bac9bedce3fad4  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1200B  jited 638B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+226: tracing  name t_drop_x  tag 7c4c2098ceece15a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1200B  jited 638B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+227: tracing  name sys_exit  tag b2865c00798809f0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2040B  jited 1470B  memlock 4096B  map_ids 47,48,55,56,44,53,45
+	btf_id 105
+228: tracing  name accept_x  tag a68f474aaeebab9e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8784B  jited 5081B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+229: tracing  name accept4_x  tag 1ccae05ed274de48  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 10808B  jited 6270B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+230: tracing  name access_x  tag 9fc75cba82382bae  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3912B  jited 2325B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+231: tracing  name bind_x  tag d8e20d2ec038eba7  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 6056B  jited 3464B  memlock 8192B  map_ids 48,51,55,52,53
+	btf_id 105
+232: tracing  name bpf_x  tag c0fc48ed6ba15897  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1632B  jited 830B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+233: tracing  name brk_x  tag df870815af43410c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2688B  jited 1317B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+234: tracing  name capset_x  tag bc84a20440648868  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2488B  jited 1224B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+235: tracing  name chdir_x  tag 8ad1229c7449e939  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2096B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+236: tracing  name chmod_x  tag 72d68dba2675fdfa  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3840B  jited 2294B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+237: tracing  name chown_x  tag b59613557d60013a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4192B  jited 2458B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+238: tracing  name chroot_x  tag 0a13d074c446e075  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2099B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+239: tracing  name clone_x  tag 4ab65a2c5a43db20  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5128B  jited 2953B  memlock 8192B  map_ids 51,55,48,52,46
+	btf_id 105
+240: tracing  name t1_clone_x  tag c3f602c4ef3b7b3d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14744B  jited 8286B  memlock 16384B  map_ids 51,55,52,46
+	btf_id 105
+241: tracing  name t2_clone_x  tag 53864c32aea77292  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3344B  jited 2093B  memlock 4096B  map_ids 51,55,52,53
+	btf_id 105
+242: tracing  name clone3_x  tag cebccc69e593a0a2  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5128B  jited 2953B  memlock 8192B  map_ids 51,55,48,52,46
+	btf_id 105
+243: tracing  name t1_clone3_x  tag df36b4ce66e801d0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14896B  jited 8417B  memlock 16384B  map_ids 51,55,52,46
+	btf_id 105
+244: tracing  name t2_clone3_x  tag 53864c32aea77292  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3344B  jited 2093B  memlock 4096B  map_ids 51,55,52,53
+	btf_id 105
+245: tracing  name close_x  tag ce314f0f9366881f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1880B  jited 951B  memlock 4096B  map_ids 48,53,52,55
+	btf_id 105
+246: tracing  name close_range_x  tag 9f9f1c930ae0957c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2312B  jited 1140B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+247: tracing  name connect_x  tag c815e2600b4ef901  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 10392B  jited 6090B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+248: tracing  name copy_file_range_x  tag d5b04ddf8f43747a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3592B  jited 1691B  memlock 8192B  map_ids 53,52,55,48
+	btf_id 105
+249: tracing  name creat_x  tag 9bdfd130a91c47a2  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5760B  jited 3267B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+250: tracing  name delete_module_x  tag b04f8583417f7c41  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3880B  jited 2309B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+251: tracing  name dup_x  tag 7c77931917e7c3cc  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1736B  jited 873B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+252: tracing  name dup2_x  tag 8ac0be35958f5008  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2200B  jited 1080B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+253: tracing  name dup3_x  tag 42ee77f8b56dee7e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2544B  jited 1241B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+254: tracing  name epoll_create_x  tag 4ad31e27615c0efc  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1608B  jited 818B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+255: tracing  name epoll_create1_x  tag 84149f02a197a835  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1584B  jited 807B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+256: tracing  name epoll_wait_x  tag ba52a6b6212ab145  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1688B  jited 845B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+257: tracing  name eventfd_x  tag a9b2c46a06e42d82  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1792B  jited 892B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+258: tracing  name eventfd2_x  tag 2d9ad7d6d86e3564  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2088B  jited 1029B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+259: tracing  name execve_x  tag 2dfe41e1d3eb7e03  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3096B  jited 1814B  memlock 4096B  map_ids 51,55,48,52,46
+	btf_id 105
+260: tracing  name t1_execve_x  tag 360d14cfdba13b94  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3960B  jited 2232B  memlock 8192B  map_ids 51,55,52,46
+	btf_id 105
+261: tracing  name t2_execve_x  tag 844c1fd9c0088cbb  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 20488B  jited 11738B  memlock 24576B  map_ids 51,55,52,46
+	btf_id 105
+262: tracing  name t3_execve_x  tag e0616e5b5783d707  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 67000B  jited 36669B  memlock 69632B  map_ids 51,55,52,53
+	btf_id 105
+263: tracing  name execveat_x  tag 492dd3e80d84c552  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3096B  jited 1816B  memlock 4096B  map_ids 51,55,48,52,46
+	btf_id 105
+264: tracing  name t1_execveat_x  tag 077e9ec06e6348e2  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3960B  jited 2232B  memlock 8192B  map_ids 51,55,52,46
+	btf_id 105
+265: tracing  name t2_execveat_x  tag 40df1b1381892172  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 20512B  jited 11750B  memlock 24576B  map_ids 51,55,52,46
+	btf_id 105
+266: tracing  name t3_execveat_x  tag 1a314adc4993de5d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 66296B  jited 36343B  memlock 69632B  map_ids 51,55,52,53
+	btf_id 105
+267: tracing  name fchdir_x  tag e812f45650370f76  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1712B  jited 857B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+268: tracing  name fchmod_x  tag 9043382ae58a3cbc  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2088B  jited 1038B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+269: tracing  name fchmodat_x  tag 6c637f8eb6cd9b54  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4216B  jited 2473B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+270: tracing  name fchown_x  tag f0951404ce80cdb6  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2472B  jited 1210B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+271: tracing  name fchownat_x  tag 823796577b1f18e7  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4984B  jited 2839B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+272: tracing  name fcntl_x  tag be58ee48ad234cc3  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3592B  jited 1916B  memlock 8192B  map_ids 48,53,52,55
+	btf_id 105
+273: tracing  name finit_module_x  tag 530d4e5723d79be0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4216B  jited 2470B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+274: tracing  name flock_x  tag 022946d0647c0d9d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2040B  jited 1011B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+275: tracing  name fork_x  tag 73690c30c36a3852  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5128B  jited 2953B  memlock 8192B  map_ids 51,55,48,52,46
+	btf_id 105
+276: tracing  name t1_fork_x  tag f4ff34cbaaae41a0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 13896B  jited 7881B  memlock 16384B  map_ids 51,55,52,46
+	btf_id 105
+277: tracing  name t2_fork_x  tag 53864c32aea77292  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3344B  jited 2093B  memlock 4096B  map_ids 51,55,52,53
+	btf_id 105
+278: tracing  name fsconfig_x  tag 3f5f50dab0a1d210  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5880B  jited 3322B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+279: tracing  name fstat_x  tag 358ac4093112dd97  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1712B  jited 857B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+280: tracing  name futex_x  tag 157def908e4f23ad  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2816B  jited 1379B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+281: tracing  name generic_x  tag 68dc40bcfb324b7a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1384B  jited 763B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+282: tracing  name getcwd_x  tag ee87d287a4bf5dee  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3512B  jited 2135B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+283: tracing  name getdents_x  tag 86257b2d0efa88c3  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1712B  jited 860B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+284: tracing  name getdents64_x  tag 6064f44035fb0ba0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1712B  jited 860B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+285: tracing  name getegid_x  tag 7ae08bab7efcc462  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1104B  jited 589B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+286: tracing  name geteuid_x  tag 9198791584676b2b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1104B  jited 589B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+287: tracing  name getgid_x  tag 90da30f1ad089d5a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1104B  jited 589B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+288: tracing  name getpeername_x  tag 6a608f5426f52811  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 944B  jited 506B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+289: tracing  name getresgid_x  tag 943a08627e736ca4  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2416B  jited 1190B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+290: tracing  name getresuid_x  tag 69d4a4a2aeac7755  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2416B  jited 1190B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+291: tracing  name getrlimit_x  tag 0d56b8bb0c049821  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2968B  jited 1465B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+292: tracing  name getsockname_x  tag a2f77ab5b3715139  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 944B  jited 506B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+293: tracing  name getsockopt_x  tag e6613e7c0362b62e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8248B  jited 5109B  memlock 12288B  map_ids 51,55,48,52,53
+	btf_id 105
+294: tracing  name getuid_x  tag 7cd8e36bb2388241  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1104B  jited 589B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+295: tracing  name init_module_x  tag 8009b3deecbbac56  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4248B  jited 2481B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+296: tracing  name inotify_init_x  tag 37d9bc948586258f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1296B  jited 674B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+297: tracing  name inotify_init1_x  tag 233870b01c488fb9  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1672B  jited 845B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+298: tracing  name io_uring_enter_x  tag 6ae255482c57b6b2  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3160B  jited 1525B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+299: tracing  name io_uring_register_x  tag fdbb653dd9ae9d80  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2872B  jited 1385B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+300: tracing  name io_uring_setup_x  tag 41967be3bc3c3313  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2904B  jited 1454B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+301: tracing  name ioctl_x  tag d34d9f09333ae427  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2624B  jited 1259B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+302: tracing  name keyctl_x  tag 3130275122376c11  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 16808B  jited 8685B  memlock 20480B  map_ids 51,55,48,52,53
+	btf_id 105
+303: tracing  name kill_x  tag c08d6b1e3cbc032e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1992B  jited 991B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+304: tracing  name lchown_x  tag 17ab5b9c76cd486c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4192B  jited 2458B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+305: tracing  name link_x  tag 91ff7ea59e09049b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4016B  jited 2376B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+306: tracing  name linkat_x  tag 0c116e327ccb61ea  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5184B  jited 2941B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+307: tracing  name listen_x  tag 659c3d043c01ede2  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2664B  jited 1329B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+308: tracing  name llseek_x  tag c6a15e86a9ae9a6f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2744B  jited 1328B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+309: tracing  name lseek_x  tag e2ad83b8d0ad7cbb  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2504B  jited 1218B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+310: tracing  name lstat_x  tag 48175ae3cdf0eafd  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2096B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+311: tracing  name memfd_create_x  tag ab15e7464ef3fea4  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3840B  jited 2291B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+312: tracing  name mkdir_x  tag e8c376b7597ffd71  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3832B  jited 2287B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+313: tracing  name mkdirat_x  tag 64aa9684ddda5d55  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4208B  jited 2466B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+314: tracing  name mknod_x  tag df4456ebd9a7d46f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4448B  jited 2622B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+315: tracing  name mknodat_x  tag 73b61c02bf9281f9  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4848B  jited 2813B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+316: tracing  name mlock_x  tag f3a448f103c4d094  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2168B  jited 1060B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+317: tracing  name mlock2_x  tag f45798aa4595b9fa  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2504B  jited 1214B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+318: tracing  name mlockall_x  tag 689f8763bcba1821  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1576B  jited 803B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+319: tracing  name mmap_x  tag 068c63f650edbce7  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5000B  jited 2357B  memlock 8192B  map_ids 53,52,55,48
+	btf_id 105
+320: tracing  name mmap2_x  tag 1a195547309deac5  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5000B  jited 2357B  memlock 8192B  map_ids 53,52,55,48
+	btf_id 105
+321: tracing  name mount_x  tag f827e549ac1c07c0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5024B  jited 2863B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+322: tracing  name mprotect_x  tag 992ca1fa0e09867a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2568B  jited 1235B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+323: tracing  name munlock_x  tag f117616ede9af68a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2168B  jited 1060B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+324: tracing  name munlockall_x  tag dd44066dc270e5d7  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1208B  jited 638B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+325: tracing  name munmap_x  tag 7c693a3582673e2a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3144B  jited 1517B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+326: tracing  name nanosleep_x  tag cb768f95b6fb1037  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1808B  jited 907B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+327: tracing  name newfstatat_x  tag f2fe01b7c0ddf57f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4240B  jited 2485B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+328: tracing  name open_x  tag 5614589f1be7f3db  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 7248B  jited 4032B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+329: tracing  name open_by_handle_at_x  tag 696a5c8c95562353  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1776B  jited 1062B  memlock 4096B  map_ids 51,55,48,46,52
+	btf_id 105
+330: tracing  name t1_open_by_handle_at_x  tag bb5763f9a8823a27  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 67896B  jited 37107B  memlock 69632B  map_ids 51,55,52,53
+	btf_id 105
+331: tracing  name openat_x  tag 5da4f57dfc985e6e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 7616B  jited 4217B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+332: tracing  name openat2_x  tag 92a03251fccd2da0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 7720B  jited 4276B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+333: tracing  name pidfd_getfd_x  tag b35044ea3f74ee6d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2552B  jited 1241B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+334: tracing  name pidfd_open_x  tag f2dceb5ba2df8420  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2056B  jited 1020B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+335: tracing  name pipe_x  tag 62b2bc72e4f3139e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2960B  jited 1455B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+336: tracing  name pipe2_x  tag 82281ad30fefa0a9  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3392B  jited 1652B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+337: tracing  name poll_x  tag e935ea18ef5ec98e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4440B  jited 2590B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+338: tracing  name ppoll_x  tag 7bbb74e5970d69ea  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5240B  jited 2967B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+339: tracing  name prctl_x  tag 868ca513e4ef3fff  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4408B  jited 2583B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+340: tracing  name pread64_x  tag 5f3cdfcc75837727  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 9048B  jited 5314B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+341: tracing  name preadv_x  tag 5b6d4a4af4a7bf39  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8816B  jited 4966B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+342: tracing  name prlimit64_x  tag 31e32b78dd692b66  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4096B  jited 1988B  memlock 8192B  map_ids 53,52,55,48
+	btf_id 105
+343: tracing  name process_vm_readv_x  tag 016e42b5bc491d5b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8408B  jited 4766B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+344: tracing  name process_vm_writev_x  tag f7c6a15ddd6db7bd  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8408B  jited 4766B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+345: tracing  name ptrace_x  tag 4833a6b59f18c6e9  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 6264B  jited 3806B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+346: tracing  name pwrite64_x  tag 8ca3b9183fde0fa4  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8856B  jited 5202B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+347: tracing  name pwritev_x  tag 2a2f52d63e9d3239  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 9176B  jited 5128B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+348: tracing  name quotactl_x  tag 903e6c821d842347  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8520B  jited 4851B  memlock 12288B  map_ids 51,55,48,52,53
+	btf_id 105
+349: tracing  name read_x  tag e0ccff40a915d733  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8664B  jited 5131B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+350: tracing  name readv_x  tag 41a1ae2b7bba4ea1  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8432B  jited 4783B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+351: tracing  name recv_x  tag 0b7879f213738aa0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 13240B  jited 8151B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+352: tracing  name recvfrom_x  tag 23222faacb59a04b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14168B  jited 8710B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+353: tracing  name recvmmsg_x  tag 254cd5d5d93815b6  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 18080B  jited 10268B  memlock 20480B  map_ids 51,55,48,52,53,56
+	btf_id 105
+354: tracing  name recvmsg_x  tag 5662b85d8300b83a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14320B  jited 8500B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+355: tracing  name rename_x  tag 2a7e34d529a0c81c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4016B  jited 2376B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+356: tracing  name renameat_x  tag ab4b60678b9afadf  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4792B  jited 2746B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+357: tracing  name renameat2_x  tag 4c877a2b52e5337a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5176B  jited 2934B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+358: tracing  name rmdir_x  tag 825f46c1e709304a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2099B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+359: tracing  name seccomp_x  tag a9f0122207d009fa  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2152B  jited 1054B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+360: tracing  name select_x  tag 1b970a4dfa0074b5  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1200B  jited 630B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+361: tracing  name semctl_x  tag 1af1728dcbc07059  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3032B  jited 1508B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+362: tracing  name semget_x  tag de1b9d5ea305b04d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2320B  jited 1147B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+363: tracing  name semop_x  tag 6e4e2eadf601747f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2912B  jited 1439B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+364: tracing  name send_x  tag 2f76b904d6c0deaf  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 13128B  jited 8034B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+365: tracing  name sendfile_x  tag afce221684f13cf8  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3160B  jited 1507B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+366: tracing  name sendmmsg_x  tag 31fb74a8758bbea9  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 18360B  jited 10425B  memlock 20480B  map_ids 51,55,48,52,53,56
+	btf_id 105
+367: tracing  name sendmsg_x  tag 6b27e490d97497d8  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14624B  jited 8687B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+368: tracing  name sendto_x  tag c8cea4649a7514e1  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 14264B  jited 8752B  memlock 16384B  map_ids 51,55,48,52,56,53
+	btf_id 105
+369: tracing  name setgid_x  tag 57d245a9bd80200e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1600B  jited 813B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+370: tracing  name setns_x  tag dadc0f4ff2dd7dc0  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2776B  jited 1370B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+371: tracing  name setpgid_x  tag 3044db451a5af7dd  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2208B  jited 1084B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+372: tracing  name setregid_x  tag 9f472066a0c9e71f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1976B  jited 988B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+373: tracing  name setresgid_x  tag e39974fe768ed6ca  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2360B  jited 1162B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+374: tracing  name setresuid_x  tag db355252bf1cea5d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2360B  jited 1162B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+375: tracing  name setreuid_x  tag fd35726c161451d1  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1976B  jited 988B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+376: tracing  name setrlimit_x  tag 21832dc94526eddb  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2712B  jited 1356B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+377: tracing  name setsid_x  tag ac44fb711db4e73a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1232B  jited 650B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+378: tracing  name setsockopt_x  tag ade483cd721d9b9b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8200B  jited 5007B  memlock 12288B  map_ids 51,55,48,52,53
+	btf_id 105
+379: tracing  name setuid_x  tag 8060ce552e88db65  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1600B  jited 813B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+380: tracing  name shutdown_x  tag e19a1a2456ef6e18  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2640B  jited 1321B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+381: tracing  name signalfd_x  tag e5fc7812731d3679  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1864B  jited 929B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+382: tracing  name signalfd4_x  tag ce44faef227ccc48  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2272B  jited 1117B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+383: tracing  name socket_x  tag e3e23a8dd1818f19  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5648B  jited 3106B  memlock 8192B  map_ids 53,52,55,48,56
+	btf_id 105
+384: tracing  name socketpair_x  tag 40621b88d6f58b20  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5704B  jited 3148B  memlock 8192B  map_ids 53,52,55,48,56
+	btf_id 105
+385: tracing  name splice_x  tag 3e96b40722fca41d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2984B  jited 1430B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+386: tracing  name stat_x  tag 0866d1e68f3addc5  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2096B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+387: tracing  name symlink_x  tag 7acbaa400286e5bf  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4016B  jited 2376B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+388: tracing  name symlinkat_x  tag 0da0f37493d3640f  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4392B  jited 2555B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+389: tracing  name tgkill_x  tag 3d803f6336c9c8b4  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2472B  jited 1206B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+390: tracing  name timerfd_create_x  tag 2fd7ee13d1ffea72  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1888B  jited 946B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+391: tracing  name tkill_x  tag a062fb4ea5d55982  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1992B  jited 991B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+392: tracing  name umount_x  tag 36f1c6db201a83b7  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2099B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+393: tracing  name umount2_x  tag 2dd64fe864756a0a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3840B  jited 2291B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+394: tracing  name unlink_x  tag 38d93ea23352ee9c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3448B  jited 2099B  memlock 4096B  map_ids 51,55,48,52,53
+	btf_id 105
+395: tracing  name unlinkat_x  tag 6ece56e3a49cfb0c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4216B  jited 2473B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+396: tracing  name unshare_x  tag b06dd572e9a42b97  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2296B  jited 1156B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+397: tracing  name userfaultfd_x  tag cff8511856670968  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1608B  jited 818B  memlock 4096B  map_ids 53,52,55,48
+	btf_id 105
+398: tracing  name vfork_x  tag 90f716a7ef2355c8  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5128B  jited 2953B  memlock 8192B  map_ids 51,55,48,52,46
+	btf_id 105
+399: tracing  name t1_vfork_x  tag b8d0ef02e99f3aaa  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 13896B  jited 7881B  memlock 16384B  map_ids 51,55,52,46
+	btf_id 105
+400: tracing  name t2_vfork_x  tag 53864c32aea77292  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3344B  jited 2093B  memlock 4096B  map_ids 51,55,52,53
+	btf_id 105
+401: tracing  name write_x  tag dfcb6f357e085cab  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8472B  jited 5019B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+402: tracing  name writev_x  tag 939660fc5cf25dca  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 8800B  jited 4956B  memlock 12288B  map_ids 51,55,48,52,56,53
+	btf_id 105
+403: tracing  name pf_kernel  tag 9d1c485d10125f54  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1936B  jited 1038B  memlock 4096B  map_ids 48,53,52,55
+	btf_id 105
+404: tracing  name pf_user  tag 9d1c485d10125f54  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1936B  jited 1038B  memlock 4096B  map_ids 48,53,52,55
+	btf_id 105
+405: tracing  name t1_sched_p_exec  tag 7ca788e7e325220e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 20216B  jited 11682B  memlock 24576B  map_ids 51,55,52,54
+	btf_id 105
+406: tracing  name t2_sched_p_exec  tag 00e86373ab8e75db  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 66840B  jited 36609B  memlock 69632B  map_ids 51,55,52,53
+	btf_id 105
+407: tracing  name sched_p_exec  tag d4486b4d4b790f1a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5072B  jited 2901B  memlock 8192B  map_ids 51,55,48,54,52
+	btf_id 105
+408: tracing  name sched_proc_exit  tag cfe785a082701626  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 6040B  jited 3662B  memlock 8192B  map_ids 51,55,48,52,53
+	btf_id 105
+409: tracing  name sched_switch  tag 8c5b37474ff3fba6  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 2936B  jited 1567B  memlock 4096B  map_ids 48,53,52,55
+	btf_id 105
+410: tracing  name signal_deliver  tag 6320ff1104ae4320  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 1944B  jited 1041B  memlock 4096B  map_ids 48,53,52,55
+	btf_id 105
+411: tracepoint  name connect_e  tag af30324c76160b82  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4824B  jited 2874B  memlock 8192B  map_ids 47,48,55,51,52,53
+	btf_id 105
+412: kprobe  name ia32_connect_e  tag 550612352b68b220  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5504B  jited 3185B  memlock 8192B  map_ids 55,47,48,51,52,53
+	btf_id 105
+413: tracepoint  name creat_e  tag 16e97bd469a4e50d  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 3704B  jited 2287B  memlock 4096B  map_ids 47,48,55,51,52,53
+	btf_id 105
+414: kprobe  name ia32_creat_e  tag 5ed9b42638402893  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4264B  jited 2501B  memlock 8192B  map_ids 55,47,48,51,52,53
+	btf_id 105
+415: tracepoint  name open_e  tag e51ce2cb83fa2e7c  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4320B  jited 2614B  memlock 8192B  map_ids 47,48,55,51,52,53
+	btf_id 105
+416: kprobe  name ia32_compat_open_e  tag 1c151f7eb98d18b6  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4920B  jited 2835B  memlock 8192B  map_ids 55,47,48,51,52,53
+	btf_id 105
+417: tracepoint  name openat_e  tag d64920ab4a041a78  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4408B  jited 2659B  memlock 8192B  map_ids 47,48,55,51,52,53
+	btf_id 105
+418: kprobe  name ia32_compat_openat_e  tag 0f20bd31543ae30a  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5184B  jited 2969B  memlock 8192B  map_ids 55,47,48,51,52,53
+	btf_id 105
+419: tracepoint  name openat2_e  tag a911d6c0b6f2de74  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 4776B  jited 2831B  memlock 8192B  map_ids 47,48,55,51,52,53
+	btf_id 105
+420: kprobe  name ia32_openat2_e  tag 9d99929a3cd6541b  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 5496B  jited 3152B  memlock 8192B  map_ids 55,47,48,51,52,53
+	btf_id 105
+421: tracing  name dump_task  tag 81f06b8b1a74f027  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 210496B  jited 116207B  memlock 217088B  map_ids 49,55,48,50
+	btf_id 105
+422: tracing  name dump_task_file  tag a352f8ea50cd704e  gpl
+	loaded_at 2026-12-07T13:20:58+0300  uid 0
+	xlated 25352B  jited 15611B  memlock 339968B  map_ids 57,49,55,50,56
+	btf_id 105
+424: cgroup_device  name sd_devices  tag e3dbd137be8d6168  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 504B  jited 314B  memlock 4096B
+425: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+426: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+427: cgroup_device  name sd_devices  tag c8b47a902f1cc68b  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 464B  jited 293B  memlock 4096B
+428: cgroup_device  name sd_devices  tag 8b9c33f36f812014  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 744B  jited 452B  memlock 4096B
+429: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+430: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+431: cgroup_device  name sd_devices  tag e3dbd137be8d6168  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 504B  jited 314B  memlock 4096B
+432: cgroup_skb  name sd_fw_egress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+433: cgroup_skb  name sd_fw_ingress  tag 6deef7357e7b4530  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 64B  jited 59B  memlock 4096B
+434: cgroup_device  name sd_devices  tag ee0e253c78993a24  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 416B  jited 263B  memlock 4096B
+435: cgroup_device  name sd_devices  tag fbee7646fdd03110  gpl
+	loaded_at 2026-12-07T13:21:02+0300  uid 0
+	xlated 184B  jited 106B  memlock 4096B

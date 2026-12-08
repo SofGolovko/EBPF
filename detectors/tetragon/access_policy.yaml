@@ -1,0 +1,30 @@
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicyNamespaced
+metadata:
+  name: access-alert
+  namespace: ebpf-tests
+
+spec:
+  containerSelector:
+    matchLabels:
+      name: test-container
+
+  kprobes:
+    - call: "sys_execve"
+      syscall: true
+      message: "ACCESS_ALERT: Bash execution"
+
+      args:
+        - index: 0
+          type: "string"
+
+      selectors:
+        - matchArgs:
+            - index: 0
+              operator: Equal
+              values:
+                - "/bin/bash"
+                - "/usr/bin/bash"
+
+          matchActions:
+            - action: Post

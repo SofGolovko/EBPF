@@ -1,0 +1,14 @@
+apiVersion: tracee.aquasec.com/v1beta1
+kind: Policy
+metadata:
+  name: access-alert
+  annotations:
+    description: "ACCESS_ALERT: Bash execution in container"
+spec:
+  scope:
+    - pidns=4026532255
+    - comm=bash
+  rules:
+    - event: sched_process_exec
+      filters:
+        - comm=bash

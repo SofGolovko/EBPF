@@ -1,0 +1,10 @@
+NAMESPACE     NAME                                    READY   STATUS    RESTARTS      AGE   IP             NODE            NOMINATED NODE   READINESS GATES
+ebpf-tests    ebpf-test                               1/1     Running   0             77s   10.244.0.3     ebpf-security   <none>           <none>
+kube-system   coredns-559f6c778d-cfnwp                1/1     Running   0             34m   10.244.0.2     ebpf-security   <none>           <none>
+kube-system   etcd-ebpf-security                      1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   kindnet-c59t9                           1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   kube-apiserver-ebpf-security            1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   kube-controller-manager-ebpf-security   1/1     Running   1 (34m ago)   34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   kube-proxy-5wnrd                        1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   kube-scheduler-ebpf-security            1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>
+kube-system   storage-provisioner                     1/1     Running   0             34m   192.168.49.2   ebpf-security   <none>           <none>

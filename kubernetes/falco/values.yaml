@@ -1,0 +1,43 @@
+image:
+  tag: "0.45.2"
+
+driver:
+  enabled: true
+  kind: modern_ebpf
+
+controller:
+  kind: daemonset
+
+tty: true
+
+falcoctl:
+  artifact:
+    follow:
+      enabled: false
+
+falco:
+  json_output: true
+  rule_matching: all
+
+customRules:
+  access_rules.yaml: |-
+    - rule: Access Alert Noninteractive Bash Execution
+      desc: Detect noninteractive Bash execution in Kubernetes
+      condition: >
+        evt.type in (execve, execveat)
+        and evt.rawres = 0
+        and container.id != host
+        and k8s.ns.name = "ebpf-tests"
+        and k8s.pod.name = "ebpf-test"
+        and proc.name = bash
+        and proc.tty = 0
+      output: >
+        ACCESS_ALERT: Noninteractive Bash execution
+        (user=%user.name
+        process=%proc.name
+        command=%proc.cmdline
+        container=%container.name
+        namespace=%k8s.ns.name
+        pod=%k8s.pod.name)
+      priority: WARNING
+      tags: [access_control, container, process, kubernetes]

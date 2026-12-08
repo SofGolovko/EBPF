@@ -1,0 +1,17 @@
+- rule: Lab Noninteractive Bash Execution
+  desc: Detect noninteractive Bash execution in test container
+  condition: >
+    evt.type in (execve, execveat)
+    and evt.rawres = 0
+    and container.id != host
+    and container.name = "ebpf-test"
+    and proc.name = bash
+    and proc.tty = 0
+  output: >
+    ACCESS_ALERT: Noninteractive Bash execution
+    (user=%user.name
+    process=%proc.name
+    command=%proc.cmdline
+    container=%container.name)
+  priority: WARNING
+  tags: [lab, container, process]

@@ -1,0 +1,103 @@
+2: prog_array  name hid_jmp_table  flags 0x0
+	key 4B  value 4B  max_entries 1024  memlock 8576B
+	owner_prog_type tracing  owner jited
+323: array  name tg_conf_map  flags 0x0
+	key 4B  value 48B  max_entries 1  memlock 432B
+	btf_id 145
+324: hash  name execve_map  flags 0x0
+	key 4B  value 904B  max_entries 32768  memlock 31990528B
+	btf_id 146
+325: lru_hash  name tg_execve_joine  flags 0x0
+	key 8B  value 16B  max_entries 8192  memlock 722112B
+	btf_id 147
+326: percpu_array  name execve_map_stat  flags 0x0
+	key 4B  value 8B  max_entries 3  memlock 600B
+	btf_id 148
+327: percpu_array  name tg_execve_joine  flags 0x0
+	key 4B  value 8B  max_entries 3  memlock 600B
+	btf_id 149
+328: array  name execve_map_upda  flags 0x0
+	key 4B  value 131080B  max_entries 1  memlock 131464B
+	btf_id 150
+329: perf_event_array  name tcpmon_map  flags 0x0
+	key 4B  value 4B  max_entries 8  memlock 448B
+330: percpu_array  name tg_stats_map  flags 0x0
+	key 4B  value 14336B  max_entries 1  memlock 115080B
+	btf_id 152
+331: hash  name tg_mbset_map  flags 0x0
+	key 256B  value 8B  max_entries 1024  memlock 339648B
+	btf_id 153
+332: array  name tg_mbset_gen  flags 0x0
+	key 4B  value 8B  max_entries 1  memlock 392B
+	btf_id 154
+333: lru_percpu_hash  name tg_errmetrics_m  flags 0x0
+	key 12B  value 4B  max_entries 1024  memlock 156864B
+	btf_id 155
+335: array  name .rodata.config  flags 0x480
+	key 4B  value 8B  max_entries 1  memlock 8192B
+	btf_id 156  frozen
+336: ringbuf  name tg_rb_events  flags 0x0
+	key 0B  value 0B  max_entries 524288  memlock 539032B
+360: lru_hash  name tg_parents_bin  flags 0x0
+	key 4B  value 536B  max_entries 1  memlock 1824B
+	btf_id 180
+389: percpu_array  name execve_val  flags 0x0
+	key 4B  value 904B  max_entries 1  memlock 7624B
+	btf_id 210
+403: hash  name tg_cgtracker_ma  flags 0x0
+	key 8B  value 8B  max_entries 1  memlock 1872B
+	btf_id 224
+407: array  name cgroup_rate_opt  flags 0x0
+	key 4B  value 16B  max_entries 1  memlock 400B
+	btf_id 228
+412: percpu_array  name throttle_heap_m  flags 0x0
+	key 4B  value 160B  max_entries 1  memlock 1672B
+	btf_id 233
+417: array  name .rodata.str1.1  flags 0x480
+	key 4B  value 17B  max_entries 1  memlock 8192B
+	frozen
+421: array  name .rodata  flags 0x480
+	key 4B  value 96B  max_entries 1  memlock 8192B
+	btf_id 241  frozen
+433: percpu_hash  name cgroup_rate_map  flags 0x0
+	key 8B  value 40B  max_entries 1  memlock 1616B
+	btf_id 253
+437: percpu_array  name execve_heap  flags 0x0
+	key 4B  value 4112B  max_entries 1  memlock 33288B
+	btf_id 258
+441: array  name .rodata.str1.1  flags 0x480
+	key 4B  value 28B  max_entries 1  memlock 8192B
+	frozen
+449: hash  name tg_cgtracker_ma  flags 0x0
+	key 8B  value 8B  max_entries 1  memlock 1872B
+	btf_id 269
+456: array  name .rodata  flags 0x480
+	key 4B  value 44B  max_entries 1  memlock 8192B
+	btf_id 276  frozen
+457: percpu_array  name data_heap  flags 0x0
+	key 4B  value 32768B  max_entries 1  memlock 262536B
+	btf_id 277
+459: percpu_array  name throttle_heap_m  flags 0x0
+	key 4B  value 160B  max_entries 1  memlock 1672B
+	btf_id 279
+461: lru_hash  name tg_parents_bin  flags 0x0
+	key 4B  value 536B  max_entries 1  memlock 1824B
+	btf_id 281
+465: percpu_array  name execve_msg_heap  flags 0x0
+	key 4B  value 6232B  max_entries 1  memlock 50248B
+	btf_id 285
+474: percpu_array  name buffer_heap_map  flags 0x0
+	key 4B  value 4352B  max_entries 1  memlock 35208B
+	btf_id 294
+475: percpu_hash  name cgroup_rate_map  flags 0x0
+	key 8B  value 40B  max_entries 1  memlock 1616B
+	btf_id 295
+478: percpu_array  name tg_binary_heap  flags 0x0
+	key 4B  value 536B  max_entries 1  memlock 4680B
+	btf_id 298
+484: array  name cgroup_rate_opt  flags 0x0
+	key 4B  value 16B  max_entries 1  memlock 400B
+	btf_id 304
+507: percpu_array  name execve_heap  flags 0x0
+	key 4B  value 4112B  max_entries 1  memlock 33288B
+	btf_id 328

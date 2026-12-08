@@ -1,0 +1,1807 @@
+
+# SAMPLE 1 2026-12-08T15:40:57.270461+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.058141 1796744443950
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2030.120966 1796744453212
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.443587 1796744455805
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 624.349332 1796744456502
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.541888 1796744447324
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3046.780257 1796744450387
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2758.770839 1796744440106
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 131.701064 1796744455299
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.195451 1796744444983
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 4.847562 1796744446630
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 366.520185 1796744448866
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.325711 1796744454580
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1026.309342 1796744446970
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.513724 1796744446049
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4639104e+07 1796744443950
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.05189376e+08 1796744453212
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744455805
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.484864e+07 1796744456502
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5265792e+07 1796744447324
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.36830208e+08 1796744450387
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.41180928e+08 1796744440106
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744455299
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4276864e+07 1796744444983
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9136512e+07 1796744446630
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.716672e+08 1796744448866
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.271808e+07 1796744454580
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.39800576e+08 1796744446970
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.424896e+06 1796744446049
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744443950
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744453212
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744455805
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744456502
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744447324
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744450387
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744440106
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744455299
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744444983
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744446630
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744448866
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744454580
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744446970
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744446049
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744443950
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744453212
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744455805
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744456502
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744447324
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744450387
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744440106
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744455299
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744444983
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744446630
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744448866
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744454580
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744446970
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744446049
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38870.717562 1796744448786
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.484682752e+09 1796744448786
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744448786
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 633.016224 1796744446896
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.758763 1796744449825
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2029.675761 1796744444371
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.827872 1796744449453
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3046.61932 1796744445418
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2759.597256 1796744446893
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 131.894485 1796744454389
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.560134 1796744452970
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.177114 1796744452708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 368.437077 1796744450039
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.709268 1796744453902
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1024.649447 1796744440437
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.933543 1796744449674
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62955264e+08 1796744446896
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4897152e+07 1796744449825
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.05304064e+08 1796744444371
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5515648e+07 1796744449453
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.37080064e+08 1796744445418
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.41488128e+08 1796744446893
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0891136e+07 1796744454389
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4969088e+07 1796744452970
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9554304e+07 1796744452708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74989056e+08 1796744450039
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2972032e+07 1796744453902
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40038144e+08 1796744440437
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744449674
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744446896
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744449825
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744444371
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744449453
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744445418
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744446893
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744454389
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744452970
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744452708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744450039
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744453902
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744440437
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744449674
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 2 2026-12-08T15:41:12.206064+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.231501 1796744463321
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2030.120966 1796744453212
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.444031 1796744467236
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 624.349332 1796744456502
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.54529 1796744463236
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3048.608458 1796744465333
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2759.962585 1796744459424
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 131.701064 1796744455299
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.463919 1796744462876
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 4.920673 1796744463628
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 366.637791 1796744463904
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.327222 1796744469951
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1028.967569 1796744464427
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.523946 1796744458154
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4647296e+07 1796744463321
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.05189376e+08 1796744453212
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744467236
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.484864e+07 1796744456502
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5265792e+07 1796744463236
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.36830208e+08 1796744465333
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.41176832e+08 1796744459424
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744455299
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4039296e+07 1796744462876
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9193856e+07 1796744463628
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.716672e+08 1796744463904
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.271808e+07 1796744469951
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.3979648e+08 1796744464427
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.424896e+06 1796744458154
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744463321
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744453212
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744467236
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744456502
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744463236
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744465333
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744459424
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744455299
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744462876
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744463628
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744463904
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744469951
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744464427
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744458154
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744463321
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744453212
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744467236
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744456502
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744463236
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744465333
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744459424
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744455299
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744462876
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744463628
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744463904
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744469951
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744464427
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744458154
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38893.709071 1796744469112
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.474164224e+09 1796744469112
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744469112
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 633.393082 1796744458143
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.874706 1796744462145
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2032.339837 1796744470858
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.830171 1796744468577
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3048.007173 1796744460060
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2760.31374 1796744461224
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 131.902719 1796744471569
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.95978 1796744471252
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.335437 1796744471645
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 368.550532 1796744464478
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.710779 1796744470502
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1028.37106 1796744459475
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.954171 1796744465531
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744458143
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4901248e+07 1796744462145
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.05463808e+08 1796744470858
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5515648e+07 1796744468577
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.37092352e+08 1796744460060
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.41484032e+08 1796744461224
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0891136e+07 1796744471569
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4985472e+07 1796744471252
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9668992e+07 1796744471645
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74989056e+08 1796744464478
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2972032e+07 1796744470502
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40300288e+08 1796744459475
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744465531
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744458143
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744462145
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744470858
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744468577
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744460060
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744461224
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744471569
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744471252
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744471645
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744464478
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744470502
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744459475
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744465531
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 3 2026-12-08T15:41:27.288890+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.397178 1796744480475
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2033.094792 1796744486626
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.444475 1796744478157
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 625.111421 1796744485991
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.55156 1796744478819
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3050.888154 1796744483572
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2762.203293 1796744487112
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 131.725528 1796744486977
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.775261 1796744478892
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.061725 1796744481539
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 366.739322 1796744473912
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.327222 1796744469951
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1032.897502 1796744481288
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.571329 1796744483260
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4635008e+07 1796744480475
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.0524672e+08 1796744486626
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744478157
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4852736e+07 1796744485991
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5265792e+07 1796744478819
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.36850688e+08 1796744483572
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32583424e+08 1796744487112
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0657664e+07 1796744486977
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.40352e+07 1796744478892
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.927168e+07 1796744481539
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.716672e+08 1796744473912
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.271808e+07 1796744469951
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.3979648e+08 1796744481288
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744483260
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744480475
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744486626
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744478157
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744485991
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744478819
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744483572
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744487112
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744486977
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744478892
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744481539
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744473912
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744469951
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744481288
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744483260
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744480475
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744486626
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744478157
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744485991
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744478819
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744483572
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744487112
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744486977
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744478892
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744481539
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744473912
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744469951
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744481288
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744483260
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38904.96807 1796744480034
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.476412928e+09 1796744480034
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744480034
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 634.066267 1796744486497
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.021351 1796744476417
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2032.339837 1796744470858
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.836794 1796744481780
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3050.624882 1796744478309
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2761.767525 1796744474584
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 131.918903 1796744484778
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 464.95978 1796744471252
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.335437 1796744471645
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 368.739054 1796744486823
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.711949 1796744481579
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1032.365795 1796744477230
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.985665 1796744479139
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62963456e+08 1796744486497
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4901248e+07 1796744476417
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.05463808e+08 1796744470858
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5515648e+07 1796744481780
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.37088256e+08 1796744478309
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32890624e+08 1796744474584
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0899328e+07 1796744484778
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4985472e+07 1796744471252
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9668992e+07 1796744471645
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74989056e+08 1796744486823
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744481579
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40038144e+08 1796744477230
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.66656e+06 1796744479139
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744486497
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744476417
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744470858
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744481780
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744478309
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744474584
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744484778
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744471252
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744471645
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744486823
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744481579
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744477230
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744479139
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 4 2026-12-08T15:41:42.138588+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.494189 1796744498567
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2033.978017 1796744500224
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.445749 1796744496170
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 625.396398 1796744499811
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.586944 1796744502089
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3052.692878 1796744501165
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2762.203293 1796744487112
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 131.729075 1796744498296
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.03264 1796744496259
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.164267 1796744497151
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 366.86381 1796744490032
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.328997 1796744488228
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1035.738623 1796744499630
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.588253 1796744500118
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4655488e+07 1796744498567
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.04984576e+08 1796744500224
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744496170
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4852736e+07 1796744499811
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.529856e+07 1796744502089
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.36842496e+08 1796744501165
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32583424e+08 1796744487112
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0657664e+07 1796744498296
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4047488e+07 1796744496259
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9283968e+07 1796744497151
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.716672e+08 1796744490032
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744488228
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.3979648e+08 1796744499630
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744500118
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744498567
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744500224
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744496170
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744499811
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744502089
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744501165
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744487112
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744498296
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744496259
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744497151
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744490032
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744488228
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744499630
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744500118
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744498567
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744500224
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744496170
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744499811
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744502089
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744501165
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744487112
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744498296
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744496259
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744497151
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744490032
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744488228
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744499630
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744500118
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38922.056317 1796744500415
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.474283008e+09 1796744500415
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744500415
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 634.066267 1796744486497
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.106002 1796744495000
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2033.560489 1796744489795
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.870705 1796744497783
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3052.54325 1796744496469
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2762.697603 1796744492388
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 131.923029 1796744497728
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.195542 1796744488474
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.439525 1796744490200
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 368.81665 1796744501822
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.713138 1796744498951
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1034.782815 1796744493740
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.999895 1796744494537
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62963456e+08 1796744486497
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4905344e+07 1796744495000
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.05500672e+08 1796744489795
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5548416e+07 1796744497783
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.37108736e+08 1796744496469
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32890624e+08 1796744492388
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0899328e+07 1796744497728
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4985472e+07 1796744488474
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9673088e+07 1796744490200
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74989056e+08 1796744501822
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744498951
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40038144e+08 1796744493740
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744494537
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744486497
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744495000
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744489795
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744497783
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744496469
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744492388
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744497728
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744488474
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744490200
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744501822
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744498951
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744493740
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744494537
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 5 2026-12-08T15:41:57.350434+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.623071 1796744513909
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2034.906118 1796744514177
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.446625 1796744511833
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 625.805393 1796744512237
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.586944 1796744502089
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3052.692878 1796744501165
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2763.917995 1796744516740
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 131.825584 1796744512864
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.265685 1796744512810
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.265035 1796744516739
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.078889 1796744516813
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.331381 1796744503817
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1037.277614 1796744509690
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.618237 1796744515231
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4729216e+07 1796744513909
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.05259008e+08 1796744514177
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744511833
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4860928e+07 1796744512237
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.529856e+07 1796744502089
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.36842496e+08 1796744501165
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.3258752e+08 1796744516740
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.066176e+07 1796744512864
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.4059776e+07 1796744512810
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9320832e+07 1796744516739
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.716672e+08 1796744516813
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744503817
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.40214272e+08 1796744509690
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744515231
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744513909
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744514177
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744511833
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744512237
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744502089
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744501165
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744516740
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744512864
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744512810
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744516739
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744516813
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744503817
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744509690
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744515231
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744513909
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744514177
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744511833
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744512237
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744502089
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744501165
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744516740
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744512864
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744512810
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744516739
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744516813
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744503817
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744509690
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744515231
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38930.690998 1796744510543
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.474295296e+09 1796744510543
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744510543
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 634.867618 1796744516138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.221569 1796744507831
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.343843 1796744515745
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.879192 1796744507795
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3054.482152 1796744513325
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.100245 1796744515070
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.018542 1796744508058
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.56965 1796744515880
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.576345 1796744517067
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 368.985536 1796744514129
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.715538 1796744512815
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1036.992697 1796744506741
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.030269 1796744511246
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744516138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.4979072e+07 1796744507831
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.05234432e+08 1796744515745
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5548416e+07 1796744507795
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34413568e+08 1796744513325
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32890624e+08 1796744515070
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0940288e+07 1796744508058
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.5005952e+07 1796744515880
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.9714048e+07 1796744517067
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74989056e+08 1796744514129
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744512815
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40713984e+08 1796744506741
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.66656e+06 1796744511246
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744516138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744507831
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744515745
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744507795
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744513325
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744515070
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744508058
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744515880
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744517067
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744514129
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744512815
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744506741
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744511246
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 6 2026-12-08T15:45:00.190617+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.794572 1796744698948
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2036.211811 1796744698862
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447166 1796744699012
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 626.365304 1796744697386
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.801241 1796744698529
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3057.014933 1796744699009
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.614103 1796744697877
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044314 1796744698240
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.55781 1796744697131
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.600748 1796744698405
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.764595 1796744699244
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.349959 1796744699063
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1040.456073 1796744698770
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.672795 1796744696652
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3508608e+07 1796744698948
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.00163584e+08 1796744698862
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744699012
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4865024e+07 1796744697386
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744698529
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39857152e+08 1796744699009
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744697877
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744698240
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744697131
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7887232e+07 1796744698405
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744699244
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744699063
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.30379776e+08 1796744698770
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744696652
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744699886
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744699886
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744699886
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744699886
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744699886
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744699886
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744699886
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744699886
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744699886
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744699886
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744699886
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744699886
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744699886
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744699886
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744699886
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744699886
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744699886
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744699886
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744699886
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744699886
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744699886
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744699886
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744699886
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744699886
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744699886
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744699886
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744699886
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744699886
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 38930.690998 1796744510543
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.474295296e+09 1796744510543
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744510543
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 7 2026-12-08T15:45:01.951200+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.851686 1796744701479
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2036.686144 1796744701475
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447401 1796744701635
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 626.867029 1796744701313
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744701428
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3057.736456 1796744701578
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2765.297365 1796744701318
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044314 1796744701377
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.744682 1796744701183
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.713941 1796744701380
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.850295 1796744701782
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.355511 1796744701695
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1042.288517 1796744701468
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.685162 1796744701790
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3520896e+07 1796744701479
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.00159488e+08 1796744701475
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744701635
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744701313
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744701428
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39861248e+08 1796744701578
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744701318
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744701377
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744701183
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7887232e+07 1796744701380
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744701782
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744701695
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.40664832e+08 1796744701468
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744701790
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744701842
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744701842
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744701842
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744701842
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744701842
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744701842
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744701842
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744701842
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744701842
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744701842
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744701842
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744701842
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744701842
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744701842
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744701842
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744701842
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744701842
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744701842
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744701842
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744701842
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744701842
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744701842
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744701842
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744701842
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744701842
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744701842
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744701842
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744701842
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 8 2026-12-08T15:45:02.665148+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.856098 1796744702627
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2036.993946 1796744702622
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447426 1796744702642
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.022873 1796744702596
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744702610
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3058.087926 1796744702631
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2765.538503 1796744702601
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744702604
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.812898 1796744702591
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.733133 1796744702607
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.878785 1796744702568
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744702564
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1043.042531 1796744702619
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.686408 1796744702584
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3520896e+07 1796744702627
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.0043392e+08 1796744702622
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744702642
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744702596
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744702610
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39857152e+08 1796744702631
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744702601
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744702604
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744702591
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7887232e+07 1796744702607
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744702568
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744702564
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.42393344e+08 1796744702619
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744702584
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744702646
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744702646
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744702646
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744702646
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744702646
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744702646
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744702646
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744702646
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744702646
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744702646
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744702646
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744702646
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744702646
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744702646
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744702646
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744702646
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744702646
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744702646
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744702646
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744702646
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744702646
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744702646
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744702646
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744702646
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744702646
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744702646
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744702646
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744702646
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 9 2026-12-08T15:45:04.357982+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.869972 1796744703847
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2037.331444 1796744704331
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447448 1796744703946
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.210498 1796744704063
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744704324
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3058.549448 1796744703912
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2765.847612 1796744704118
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744704135
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.860179 1796744704047
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.782908 1796744704250
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.929069 1796744704034
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744704009
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1044.046325 1796744704328
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.689371 1796744704038
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3529088e+07 1796744703847
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.00163584e+08 1796744704331
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744703946
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744704063
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744704324
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39857152e+08 1796744703912
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744704118
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744704135
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0926336e+07 1796744704047
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7891328e+07 1796744704250
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744704034
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744704009
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.41914112e+08 1796744704328
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744704038
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744704343
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744704343
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704343
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744704343
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744704343
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744704343
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744704343
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744704343
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744704343
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744704343
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704343
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744704343
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744704343
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744704343
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744704343
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744704343
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704343
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744704343
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744704343
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744704343
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744704343
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744704343
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744704343
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744704343
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704343
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744704343
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744704343
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744704343
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 10 2026-12-08T15:45:04.582263+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.894513 1796744704507
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2037.347947 1796744704504
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447468 1796744704513
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.24331 1796744704530
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744704497
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3058.71355 1796744704510
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2765.886447 1796744704532
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744704536
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.880024 1796744704527
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.783383 1796744704542
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.935512 1796744704519
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744704516
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1044.086178 1796744704500
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.693445 1796744704523
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3541376e+07 1796744704507
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.0016768e+08 1796744704504
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744704513
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744704530
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744704497
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.40377344e+08 1796744704510
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744704532
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744704536
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744704527
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7891328e+07 1796744704542
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744704519
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744704516
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.41914112e+08 1796744704500
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744704523
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744704563
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744704563
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704563
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744704563
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744704563
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744704563
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744704563
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744704563
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744704563
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744704563
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704563
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744704563
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744704563
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744704563
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744704563
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744704563
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704563
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744704563
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744704563
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744704563
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744704563
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744704563
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744704563
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744704563
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744704563
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744704563
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744704563
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744704563
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 11 2026-12-08T15:45:05.477679+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.917137 1796744705241
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2037.449014 1796744705238
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447489 1796744705256
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.358649 1796744705276
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744705293
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3058.906374 1796744705252
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2766.010274 1796744705281
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744705284
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.922085 1796744705274
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.794367 1796744705290
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.958022 1796744705264
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744705259
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1044.58998 1796744705296
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.69956 1796744705268
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.353728e+07 1796744705241
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.0016768e+08 1796744705238
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744705256
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744705276
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744705293
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39861248e+08 1796744705252
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744705281
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744705284
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744705274
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7891328e+07 1796744705290
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744705264
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744705259
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.42176256e+08 1796744705296
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.4208e+06 1796744705268
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744705441
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744705441
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744705441
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744705441
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744705441
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744705441
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744705441
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744705441
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744705441
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744705441
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744705441
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744705441
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744705441
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744705441
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744705441
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744705441
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744705441
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744705441
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744705441
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744705441
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744705441
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744705441
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744705441
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744705441
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744705441
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744705441
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744705441
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744705441
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 12 2026-12-08T15:45:06.454262+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.917137 1796744705873
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2037.576192 1796744705811
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447509 1796744706160
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.441937 1796744706389
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744705700
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3059.137241 1796744706044
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2766.039413 1796744705632
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744705646
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.973885 1796744706385
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.804396 1796744705673
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 367.984503 1796744706238
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744706169
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1044.82766 1796744705759
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.707726 1796744706290
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.353728e+07 1796744705873
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.00179968e+08 1796744705811
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744706160
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.4877312e+07 1796744706389
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744705700
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39861248e+08 1796744706044
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744705632
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744705646
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0668288e+07 1796744706385
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.7891328e+07 1796744705673
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744706238
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744706169
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.41918208e+08 1796744705759
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.424896e+06 1796744706290
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744706428
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744706428
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744706428
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744706428
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744706428
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744706428
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744706428
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744706428
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744706428
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744706428
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744706428
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744706428
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744706428
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744706428
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744706428
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744706428
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744706428
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744706428
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744706428
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744706428
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744706428
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744706428
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744706428
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744706428
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744706428
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744706428
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744706428
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744706428
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0
+
+# SAMPLE 13 2026-12-08T15:45:07.903822+00:00
+# HELP container_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the container in core-seconds
+# TYPE container_cpu_usage_seconds_total counter
+container_cpu_usage_seconds_total{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 46.948345 1796744707211
+container_cpu_usage_seconds_total{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 2037.850392 1796744707157
+container_cpu_usage_seconds_total{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.447526 1796744707314
+container_cpu_usage_seconds_total{container="falco",namespace="falco",pod="falco-p8tts"} 627.460232 1796744706550
+container_cpu_usage_seconds_total{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 70.803839 1796744706814
+container_cpu_usage_seconds_total{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3059.497092 1796744707224
+container_cpu_usage_seconds_total{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2766.500433 1796744707714
+container_cpu_usage_seconds_total{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 132.044401 1796744706606
+container_cpu_usage_seconds_total{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 466.052399 1796744707704
+container_cpu_usage_seconds_total{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 5.826288 1796744706708
+container_cpu_usage_seconds_total{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 368.004324 1796744707604
+container_cpu_usage_seconds_total{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.356367 1796744707452
+container_cpu_usage_seconds_total{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1045.625999 1796744707030
+container_cpu_usage_seconds_total{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 14.709021 1796744707701
+# HELP container_memory_working_set_bytes [STABLE] Current working set of the container in bytes
+# TYPE container_memory_working_set_bytes gauge
+container_memory_working_set_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.353728e+07 1796744707211
+container_memory_working_set_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.00220928e+08 1796744707157
+container_memory_working_set_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.65888e+06 1796744707314
+container_memory_working_set_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 8.5139456e+07 1796744706550
+container_memory_working_set_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.5138816e+07 1796744706814
+container_memory_working_set_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.39861248e+08 1796744707224
+container_memory_working_set_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.31731456e+08 1796744707714
+container_memory_working_set_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 6.0649472e+07 1796744706606
+container_memory_working_set_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.0672384e+07 1796744707704
+container_memory_working_set_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.8153472e+07 1796744706708
+container_memory_working_set_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 2.71675392e+08 1796744707604
+container_memory_working_set_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2713984e+07 1796744707452
+container_memory_working_set_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.419264e+08 1796744707030
+container_memory_working_set_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.424896e+06 1796744707701
+# HELP container_start_time_seconds [STABLE] Start time of the container since unix epoch in seconds
+# TYPE container_start_time_seconds gauge
+container_start_time_seconds{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.7967349247425914e+09
+container_start_time_seconds{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 1.7967209359497738e+09
+container_start_time_seconds{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209661380723e+09
+container_start_time_seconds{container="falco",namespace="falco",pod="falco-p8tts"} 1.7967210149082456e+09
+container_start_time_seconds{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 1.7967209637822468e+09
+container_start_time_seconds{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 1.7967209358744597e+09
+container_start_time_seconds{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.7967209360218606e+09
+container_start_time_seconds{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 1.796720958301106e+09
+container_start_time_seconds{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 1.7967209350889547e+09
+container_start_time_seconds{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.796744165091882e+09
+container_start_time_seconds{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 1.7967209675386271e+09
+container_start_time_seconds{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.7967349252413788e+09
+container_start_time_seconds{container="tracee",namespace="tracee",pod="tracee-96dx9"} 1.796734938036972e+09
+container_start_time_seconds{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 1.79673492658829e+09
+# HELP container_swap_limit_bytes [ALPHA] Current amount of the container swap limit in bytes. Reported only on non-windows systems
+# TYPE container_swap_limit_bytes gauge
+container_swap_limit_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744707776
+container_swap_limit_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744707776
+container_swap_limit_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744707776
+container_swap_limit_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744706550
+container_swap_limit_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744707776
+container_swap_limit_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744707776
+container_swap_limit_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744707776
+container_swap_limit_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744707776
+container_swap_limit_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744707776
+container_swap_limit_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744707776
+container_swap_limit_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744707776
+container_swap_limit_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744707776
+container_swap_limit_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744707776
+container_swap_limit_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744707776
+# HELP container_swap_usage_bytes [ALPHA] Current amount of the container swap usage in bytes. Reported only on non-windows systems
+# TYPE container_swap_usage_bytes gauge
+container_swap_usage_bytes{container="coredns",namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744707776
+container_swap_usage_bytes{container="etcd",namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744707776
+container_swap_usage_bytes{container="export-stdout",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744707776
+container_swap_usage_bytes{container="falco",namespace="falco",pod="falco-p8tts"} 0 1796744706550
+container_swap_usage_bytes{container="kindnet-cni",namespace="kube-system",pod="kindnet-c59t9"} 0 1796744707776
+container_swap_usage_bytes{container="kube-apiserver",namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744707776
+container_swap_usage_bytes{container="kube-controller-manager",namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744707776
+container_swap_usage_bytes{container="kube-proxy",namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744707776
+container_swap_usage_bytes{container="kube-scheduler",namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744707776
+container_swap_usage_bytes{container="metrics-server",namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744707776
+container_swap_usage_bytes{container="tetragon",namespace="kube-system",pod="tetragon-blxvb"} 0 1796744707776
+container_swap_usage_bytes{container="tetragon-operator",namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744707776
+container_swap_usage_bytes{container="tracee",namespace="tracee",pod="tracee-96dx9"} 0 1796744707776
+container_swap_usage_bytes{container="tracee-operator",namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744707776
+# HELP node_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the node in core-seconds
+# TYPE node_cpu_usage_seconds_total counter
+node_cpu_usage_seconds_total 39125.60797 1796744696818
+# HELP node_memory_working_set_bytes [STABLE] Current working set of the node in bytes
+# TYPE node_memory_working_set_bytes gauge
+node_memory_working_set_bytes 2.447777792e+09 1796744696818
+# HELP node_swap_usage_bytes [ALPHA] Current swap usage of the node in bytes. Reported only on non-windows systems
+# TYPE node_swap_usage_bytes gauge
+node_swap_usage_bytes 0 1796744696818
+# HELP pod_cpu_usage_seconds_total [STABLE] Cumulative cpu time consumed by the pod in core-seconds
+# TYPE pod_cpu_usage_seconds_total counter
+pod_cpu_usage_seconds_total{namespace="falco",pod="falco-p8tts"} 635.25586 1796744697138
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 47.407133 1796744696939
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="etcd-ebpf-security"} 2035.872679 1796744696941
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kindnet-c59t9"} 70.943696 1796744695663
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 3055.496122 1796744695676
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 2764.64086 1796744697016
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-proxy-5wnrd"} 132.234285 1796744696649
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 465.792854 1796744697042
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 70.783502 1796744696023
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-blxvb"} 369.058274 1796744695708
+pod_cpu_usage_seconds_total{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 5.733516 1796744697067
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-96dx9"} 1039.325935 1796744695676
+pod_cpu_usage_seconds_total{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 15.08519 1796744696627
+# HELP pod_memory_working_set_bytes [STABLE] Current working set of the pod in bytes
+# TYPE pod_memory_working_set_bytes gauge
+pod_memory_working_set_bytes{namespace="falco",pod="falco-p8tts"} 1.62967552e+08 1796744697138
+pod_memory_working_set_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 1.3758464e+07 1796744696939
+pod_memory_working_set_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 1.0067968e+08 1796744696941
+pod_memory_working_set_bytes{namespace="kube-system",pod="kindnet-c59t9"} 1.5532032e+07 1796744695663
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 4.34515968e+08 1796744695676
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 1.32042752e+08 1796744697016
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 6.1210624e+07 1796744696649
+pod_memory_working_set_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 7.161856e+07 1796744697042
+pod_memory_working_set_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 1.830912e+07 1796744696023
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-blxvb"} 2.74993152e+08 1796744695708
+pod_memory_working_set_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 1.2967936e+07 1796744697067
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-96dx9"} 1.40455936e+08 1796744695676
+pod_memory_working_set_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 9.670656e+06 1796744696627
+# HELP pod_swap_usage_bytes [ALPHA] Current amount of the pod swap usage in bytes. Reported only on non-windows systems
+# TYPE pod_swap_usage_bytes gauge
+pod_swap_usage_bytes{namespace="falco",pod="falco-p8tts"} 0 1796744697138
+pod_swap_usage_bytes{namespace="kube-system",pod="coredns-559f6c778d-bjkpx"} 0 1796744696939
+pod_swap_usage_bytes{namespace="kube-system",pod="etcd-ebpf-security"} 0 1796744696941
+pod_swap_usage_bytes{namespace="kube-system",pod="kindnet-c59t9"} 0 1796744695663
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-apiserver-ebpf-security"} 0 1796744695676
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-controller-manager-ebpf-security"} 0 1796744697016
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-proxy-5wnrd"} 0 1796744696649
+pod_swap_usage_bytes{namespace="kube-system",pod="kube-scheduler-ebpf-security"} 0 1796744697042
+pod_swap_usage_bytes{namespace="kube-system",pod="metrics-server-768f9f6999-6kknj"} 0 1796744696023
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-blxvb"} 0 1796744695708
+pod_swap_usage_bytes{namespace="kube-system",pod="tetragon-operator-d87d9b554-zz7nq"} 0 1796744697067
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-96dx9"} 0 1796744695676
+pod_swap_usage_bytes{namespace="tracee",pod="tracee-operator-5685dccbc9-7vzgq"} 0 1796744696627
+# HELP resource_scrape_error [STABLE] 1 if there was an error while getting container metrics, 0 otherwise
+# TYPE resource_scrape_error gauge
+resource_scrape_error 0

@@ -1,0 +1,15 @@
+
+apiVersion: tracee.aquasec.com/v1beta1
+kind: Policy
+metadata:
+  name: shell-exec-observe
+  annotations:
+    description: Detect bash execution with an interactive terminal
+spec:
+  scope:
+    - global
+  rules:
+    - event: sched_process_exec
+      filters:
+        - comm=bash
+        - data.stdin_path=/dev/pts/*
